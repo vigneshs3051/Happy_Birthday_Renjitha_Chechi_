@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday Renjitha Chechi</title>
+<meta name="claude:search" content="A personal birthday surprise page for Renjitha chechi. Tap to open, hear a song, swipe through photos, read a letter and blow out a candle on a cake. Purple and gold, scrapbook style.">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="assets/solo.jpg" as="image">
+</head>
+<body class="locked">
+<div id="decor" aria-hidden="true"></div>
+<audio id="song" src="assets/song.mp3" preload="auto" loop></audio>
+
+<div id="gate">
+  <p class="script big">For u</p>
+  <p class="script name">Renjitha chechi 💜</p>
+  <p>A little surprise is waiting. Turn your volume up.</p>
+  <button id="open">Open your surprise</button>
+</div>
+
+<main>
+  <section class="hero">
+    <h1 class="script">Happy Birthday<span class="name2">Renjitha chechi</span></h1>
+    <img class="arch shake" src="assets/solo.jpg" alt="The birthday girl smiling in a garden">
+    <p>Today the whole world gets to celebrate you.</p>
+  </section>
+
+  <section>
+    <h2 class="script">Our moments</h2>
+    <div id="slider">
+      <figure><img class="shake" src="assets/solo.jpg" alt="Solo portrait in a garden"><figcaption>That smile</figcaption></figure>
+      <figure><img src="assets/together.jpg" alt="Two women smiling together"><figcaption>Sisters by heart</figcaption></figure>
+      <figure><img src="assets/graduation.jpg" alt="Graduation day photo"><figcaption>Proud days</figcaption></figure>
+      <figure><img src="assets/mixtape.jpg" alt="Mixtape keepsake"><figcaption>Our mixtape</figcaption></figure>
+    </div>
+    <div id="dots"></div>
+  </section>
+
+  <section>
+    <h2 class="script">Why you are special</h2>
+    <div class="card"><h3>Your smile</h3><p>It can turn an ordinary day into a good one.</p></div>
+    <div class="card"><h3>Your heart</h3><p>You care without being asked and give without keeping count.</p></div>
+    <div class="card"><h3>Your strength</h3><p>You keep going, gracefully, even when things are hard.</p></div>
+  </section>
+
+  <section>
+    <h2 class="script">A letter for you</h2>
+    <button id="envelope">Read my letter</button>
+    <article id="letter" hidden>
+      <p class="script hello">My dearest Renjitha chechi,</p>
+      <p>Happy birthday! Some people are sisters by birth. You became mine through laughter, long talks and all the little moments in between.</p>
+      <p>You have listened when I needed to speak, and stayed when I had no words at all. With you I never have to pretend. That is the rarest gift a friend can give.</p>
+      <p>I hope this year brings you peace in your heart, courage for your dreams and reasons to laugh until your eyes water. Whenever life feels heavy, remember that you have a sister in me.</p>
+      <p>Wherever we go and however busy we get, my place beside you stays.</p>
+      <p class="script sign">With all my love 💜</p>
+    </article>
+  </section>
+
+  <section>
+    <h2 class="script">My wishes for you</h2>
+    <ul>
+      <li>Good health and calm mornings</li>
+      <li>Success in everything you work for</li>
+      <li>People who love you the way you deserve</li>
+      <li>Many more birthdays together</li>
+    </ul>
+  </section>
+
+  <section class="end">
+    <h2 class="script">Make a wish</h2>
+    <button id="cake" aria-label="Blow out the candle">🎂</button>
+    <p id="wish">Close your eyes, wish, then tap the cake.</p>
+  </section>
+</main>
+<button id="mute" hidden>Pause music</button>
+<script src="script.js"></script>
+</body>
+</html>
